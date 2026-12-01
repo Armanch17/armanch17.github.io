@@ -69,6 +69,7 @@
     </figure>
   </div>
 
+  <div id="more-features" class="more-features" hidden>
   <div class="feature-showcase">
     <figure class="shot">
       <img src="images/ad-journal.webp?v=9" width="1920" height="1704" loading="lazy" decoding="async" alt="Скриншот журнала изменений расширения.">
@@ -150,6 +151,8 @@
       <figcaption>Раздел «Реклама»: расход по видам, ДРР по неделям и по товарам.</figcaption>
     </figure>
   </div>
+  </div>
+  <p class="more"><button type="button" class="more-toggle" aria-controls="more-features" aria-expanded="false">Показать все</button></p>
 </section>
 
 <section aria-labelledby="start">
@@ -162,7 +165,7 @@
         <li>После оплаты я открываю доступ вашему аккаунту Google. Установите расширение из магазина Chrome по ссылке, которую я пришлю.</li>
         <li>В кабинете продавца Ozon создайте отдельный API-ключ для расширения: Настройки → Seller API. Роли: Admin read only, Product, Actions. Полную роль Admin не выбирайте.</li>
         <li>Откройте настройки расширения и в разделе «Ключ Ozon» введите Client-Id, API-ключ и пароль. Паролем ключ шифруется в браузере. После запуска Chrome его нужно ввести один раз.</li>
-        <li>В разделе «Пороги цен» нажмите «Скачать таблицу для Excel». В таблице уже есть все ваши товары с ценой и индексом. Впишите в столбец «Порог» минимальную цену, у товаров, которые трогать не нужно, поставьте «да» в столбце «Не трогать». Если заполнить «Себестоимость», расширение покажет цену, ниже которой продажа уходит в минус.</li>
+        <li>В разделе «Пороги цен» нажмите «Скачать таблицу для Excel». В таблице уже есть все ваши товары с ценой и индексом. Впишите в столбец «Порог» минимальную цену. У товаров, которые трогать не нужно, поставьте «да» в столбце «Не трогать». Если заполнить «Себестоимость», расширение покажет цену, ниже которой продажа уходит в минус.</li>
         <li>Сохраните таблицу в формате CSV и загрузите её кнопкой «Загрузить пороги». Товары без порога расширение не трогает.</li>
         <li>В разделе «Правила и расписание» задайте целевой индекс, часы проверок и интервал. Для начала оставьте режим «С подтверждением»: расширение покажет новые цены и отправит их в Ozon только после вашего согласия.</li>
       </ol>
@@ -182,6 +185,15 @@
 
 </div>
 <script>
+const moreBtn = document.querySelector('.more-toggle');
+const moreBox = document.getElementById('more-features');
+moreBtn.addEventListener('click', () => {
+  const open = moreBox.hidden;
+  moreBox.hidden = !open;
+  moreBtn.setAttribute('aria-expanded', String(open));
+  moreBtn.textContent = open ? 'Свернуть' : 'Показать все';
+  if (!open) moreBtn.scrollIntoView({ block: 'center' });
+});
 document.addEventListener('click', (e) => {
   for (const d of document.querySelectorAll('details.buy[open]')) {
     if (!d.contains(e.target) || e.target.closest('.buy-menu a')) d.open = false;
