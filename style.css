@@ -805,3 +805,45 @@ section {
 .all-settings li + li {
   margin-top: 6px;
 }
+
+.all-settings ul:has(.setting) {
+  padding-left: 0;
+  list-style: none;
+}
+
+.setting {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+.all-settings li.setting + li.setting {
+  margin-top: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.setting-shots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.setting-shots img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.setting:not(:has(.setting-shots)) .setting-text {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .setting {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
