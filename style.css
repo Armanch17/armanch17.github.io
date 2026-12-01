@@ -253,6 +253,20 @@ section {
   max-width: 40rem;
 }
 
+.setup {
+  margin: 32px 0 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.steps {
+  padding-left: 1.4em;
+}
+
+.steps li + li {
+  margin-top: 8px;
+}
+
 .note {
   color: var(--muted);
   font-size: 0.9375rem;
