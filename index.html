@@ -152,7 +152,7 @@
     </figure>
   </div>
   </div>
-  <p class="more"><button type="button" class="more-toggle" aria-controls="more-features" aria-expanded="false">Показать все</button></p>
+  <button type="button" class="drawer-toggle" aria-controls="more-features" aria-expanded="false" data-open-text="Свернуть"><span class="drawer-text">Показать все</span><span class="drawer-arrow" aria-hidden="true"></span></button>
 </section>
 
 <section aria-labelledby="start">
@@ -169,6 +169,45 @@
         <li>Сохраните таблицу в формате CSV и загрузите её кнопкой «Загрузить пороги». Товары без порога расширение не трогает.</li>
         <li>В разделе «Правила и расписание» задайте целевой индекс, часы проверок и интервал. Для начала оставьте режим «С подтверждением»: расширение покажет новые цены и отправит их в Ozon только после вашего согласия.</li>
       </ol>
+      <button type="button" class="drawer-toggle drawer-top" aria-controls="all-settings" aria-expanded="false"><span class="drawer-text">Все настройки работы</span><span class="drawer-arrow" aria-hidden="true"></span></button>
+      <div id="all-settings" class="all-settings text" hidden>
+        <p class="note">В скобках — значения по умолчанию.</p>
+        <h4>Правила и расписание</h4>
+        <ul>
+          <li><strong>Целевой индекс при снижении (0,99).</strong> Если индекс цены стал умеренным или невыгодным, расширение снижает цену до этого индекса.</li>
+          <li><strong>Индекс, если мешает порог (1,0).</strong> Если до целевого индекса не даёт дойти порог, расширение снижает цену до этого индекса. Не получается и так — снижает ровно настолько, чтобы индекс стал выгоднее. Ниже порога цена не опускается.</li>
+          <li><strong>Порог демпинга (0,94).</strong> Индекс не выше этого числа значит, что цена заметно ниже, чем у конкурентов. Такую цену расширение поднимает.</li>
+          <li><strong>Индекс при повышении (0,95).</strong> До этого индекса расширение поднимает цену при демпинге.</li>
+          <li><strong>Индекс после выхода из бустинга (0,99).</strong> Если новая цена выше лимита «Эластичного бустинга», расширение выводит товар из него и ставит цену под этот индекс.</li>
+          <li><strong>Повышение за сутки, не больше % (3).</strong> За сутки цена вырастет не больше чем на этот процент от самой низкой цены за эти сутки.</li>
+          <li><strong>Льготная комиссия Ozon, до этой цены (300 ₽).</strong> Дешёвый товар расширение не поднимет дороже этой суммы: выше комиссия Ozon больше. 0 — не учитывать.</li>
+          <li><strong>Шаг за раз без подтверждения, % (15).</strong> Если цена меняется на больший процент, расширение ждёт вашего подтверждения даже в автоматическом режиме.</li>
+          <li><strong>Доля изменений для подтверждения всей проверки, % (30).</strong> Если за одну проверку меняется больше этой доли товаров, вся проверка ждёт вашего подтверждения.</li>
+          <li><strong>Проверки с, до и интервал (с 9:00 до 21:00 по Москве, раз в 3 часа).</strong> В эти часы расширение проверяет цены, пока открыт Chrome.</li>
+          <li><strong>Режим (с подтверждением).</strong> «С подтверждением»: вы видите список изменений с причинами и отмечаете, что применить. «Автоматически»: расширение меняет цены само.</li>
+          <li><strong>Пауза</strong> на панели расширения останавливает изменение цен.</li>
+        </ul>
+        <h4>Сборка</h4>
+        <ul>
+          <li><strong>Этикетки (маленькие).</strong> Маленькие 58×40 мм для термопринтера или обычные.</li>
+        </ul>
+        <h4>Кабинет Ozon</h4>
+        <ul>
+          <li><strong>Стрелка у края окна (включена).</strong> Открывает панель расширения в кабинете Ozon. Без неё панель открывается значком расширения справа от адресной строки Chrome.</li>
+          <li><strong>Пометки ненадёжных покупателей (включены).</strong> В заказах рядом с номером отправления видно, сколько заказов покупатель выкупил.</li>
+        </ul>
+        <h4>Аналитика</h4>
+        <ul>
+          <li><strong>Выкуп ниже, подсвечивать (70 %).</strong> Товары с выкупом ниже этого процента выделяются в отчётах.</li>
+          <li><strong>Ненадёжный покупатель (выкуп не больше 20 %).</strong> По этому порогу покупатели отмечаются в «Сборке» и в заказах.</li>
+          <li><strong>Остатка меньше чем на, дней (14).</strong> Товар помечается «пора везти».</li>
+          <li><strong>Без продаж больше, дней (30).</strong> Товар помечается «залежался».</li>
+          <li><strong>Ставка УСН «Доходы» (6 %).</strong> По ней считается налог в разделе «Доход». 0 — налог не считать.</li>
+          <li><strong>Авансы УСН за год уже уплачены.</strong> Расширение вычитает их из налога и показывает, сколько осталось заплатить.</li>
+          <li><strong>Поставки FBO, как часто везёте (раз в две недели).</strong> Под эту частоту Ozon считает, сколько товара советует привезти.</li>
+          <li><strong>Себестоимость</strong> вписывается в таблицу порогов. По ней расширение считает прибыль и цену без убытка.</li>
+        </ul>
+      </div>
 </section>
 
 <section aria-labelledby="security">
@@ -185,15 +224,18 @@
 
 </div>
 <script>
-const moreBtn = document.querySelector('.more-toggle');
-const moreBox = document.getElementById('more-features');
-moreBtn.addEventListener('click', () => {
-  const open = moreBox.hidden;
-  moreBox.hidden = !open;
-  moreBtn.setAttribute('aria-expanded', String(open));
-  moreBtn.textContent = open ? 'Свернуть' : 'Показать все';
-  if (!open) moreBtn.scrollIntoView({ block: 'center' });
-});
+for (const btn of document.querySelectorAll('.drawer-toggle')) {
+  const box = document.getElementById(btn.getAttribute('aria-controls'));
+  const label = btn.querySelector('.drawer-text');
+  const closedText = label.textContent;
+  btn.addEventListener('click', () => {
+    const open = box.hidden;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    if (btn.dataset.openText) label.textContent = open ? btn.dataset.openText : closedText;
+    if (!open) btn.scrollIntoView({ block: 'nearest' });
+  });
+}
 document.addEventListener('click', (e) => {
   for (const d of document.querySelectorAll('details.buy[open]')) {
     if (!d.contains(e.target) || e.target.closest('.buy-menu a')) d.open = false;
