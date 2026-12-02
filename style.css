@@ -500,6 +500,13 @@ section {
   filter: none;
 }
 
+.feature-showcase .shot img.cropped {
+  object-fit: cover;
+  object-position: top;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 72px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 72px), transparent);
+}
+
 .ideas {
   margin: 0;
   padding-left: 1.2em;
