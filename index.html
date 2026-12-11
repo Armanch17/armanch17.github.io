@@ -24,7 +24,15 @@
 <link rel="stylesheet" href="style.css?v=17">
 <style>
 .mockup-note { padding: 6px 12px; background: #e3b46c; color: #121715; font: 600 13px/1.4 var(--font); text-align: center; }
-.demo-pair { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.head-title { display: block; }
+.head-title h1 { margin-bottom: 22px; }
+.demo-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 12px; margin-bottom: 12px; }
+.demo-card { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border: 1px solid var(--rule); border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none; transition: border-color 0.15s ease; }
+.demo-card:hover { border-color: var(--green); }
+.demo-card img { flex: none; border-radius: 7px; }
+.demo-card strong { display: block; font-size: 1.0625rem; font-weight: 700; }
+.demo-card small { display: block; color: var(--muted); font-size: 0.875rem; }
+@media (max-width: 600px) { .demo-pair { grid-template-columns: minmax(0, 1fr); } }
 .mp-icon { vertical-align: -3px; margin-right: 6px; border-radius: 4px; }
 .mp-switch { display: flex; gap: 4px; width: max-content; max-width: 100%; margin: 8px 0 24px; padding: 4px; border-radius: 12px; background: var(--surface); border: 1px solid var(--rule); }
 .mp-switch button { padding: 8px 18px; border: 0; border-radius: 9px; background: none; color: var(--muted); font: 600 15px var(--font); cursor: pointer; }
@@ -37,14 +45,12 @@
 <div class="inner-head">
   <div class="head-title">
     <h1>Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета</h1>
-    <span class="demo-pair"><a class="demo-button" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener">Демо Ozon</a><a class="demo-button" href="https://market-price-demo.pages.dev/" target="_blank" rel="noopener">Демо Маркета</a></span>
+    <div class="demo-pair"><a class="demo-card" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener"><img src="images/market/icon-ozon.png" width="28" height="28" alt=""><span><strong>Демо для Ozon</strong><small>В браузере, без установки</small></span></a><a class="demo-card" href="https://market-price-demo.pages.dev/" target="_blank" rel="noopener"><img src="images/market/icon-market.png" width="28" height="28" alt=""><span><strong>Демо для Яндекс Маркета</strong><small>В браузере, без установки</small></span></a></div>
   </div>
   <div class="head-copy">
   <p class="lead">Меня зовут Арман. Я разработал Pricewise для продавцов Ozon и Яндекс Маркета. На Ozon в реальной торговле расширение работает на ассортименте больше 600 товаров.</p>
   <p class="lead lead-accent">Своего сервера расширению не нужно. Оно работает прямо в Google Chrome, обновления приходят автоматически.</p>
   <div class="demo-link">
-    <a class="pill" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener"><img class="mp-icon" src="images/market/icon-ozon.png" width="16" height="16" alt="">Демо для Ozon</a>
-    <a class="pill" href="https://market-price-demo.pages.dev/" target="_blank" rel="noopener"><img class="mp-icon" src="images/market/icon-market.png" width="16" height="16" alt="">Демо для Яндекс Маркета</a>
     <details class="buy">
       <summary class="pill">Написать для покупки Pricewise</summary>
       <div class="buy-menu">
