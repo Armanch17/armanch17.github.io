@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121715">
-<title>Pricewise — расширение Chrome для продавцов маркетплейсов: Арман</title>
-<meta name="description" content="Pricewise — расширение Chrome для цен, сборки FBS, аналитики и логистики магазина. Демо можно попробовать прямо на сайте.">
+<title>Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета: Арман</title>
+<meta name="description" content="Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета: цены, сборка FBS, аналитика и логистика магазина. Демо можно попробовать прямо на сайте.">
 <link rel="canonical" href="https://armanch17.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://armanch17.github.io/">
-<meta property="og:title" content="Pricewise — расширение Chrome для продавцов маркетплейсов: Арман">
-<meta property="og:description" content="Pricewise — расширение Chrome для цен, сборки FBS, аналитики и логистики магазина. Демо можно попробовать прямо на сайте.">
+<meta property="og:title" content="Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета: Арман">
+<meta property="og:description" content="Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета: цены, сборка FBS, аналитика и логистика магазина. Демо можно попробовать прямо на сайте.">
 <meta property="og:image" content="https://armanch17.github.io/images/cover.png?v=6">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -22,20 +22,29 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=17">
+<style>
+.mockup-note { padding: 6px 12px; background: #e3b46c; color: #121715; font: 600 13px/1.4 var(--font); text-align: center; }
+.demo-pair { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.mp-icon { vertical-align: -3px; margin-right: 6px; border-radius: 4px; }
+.mp-switch { display: flex; gap: 4px; width: max-content; max-width: 100%; margin: 8px 0 24px; padding: 4px; border-radius: 12px; background: var(--surface); border: 1px solid var(--rule); }
+.mp-switch button { padding: 8px 18px; border: 0; border-radius: 9px; background: none; color: var(--muted); font: 600 15px var(--font); cursor: pointer; }
+.mp-switch button[aria-selected="true"] { background: var(--green); color: #fff; }
+</style>
 </head>
 <body>
 <div class="page">
 
 <div class="inner-head">
   <div class="head-title">
-    <h1>Pricewise — расширение Chrome для продавцов маркетплейсов</h1>
-    <a class="demo-button" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener">Демо</a>
+    <h1>Pricewise — расширение Chrome для продавцов Ozon и Яндекс Маркета</h1>
+    <span class="demo-pair"><a class="demo-button" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener">Демо Ozon</a><a class="demo-button" href="https://market-price-demo.pages.dev/" target="_blank" rel="noopener">Демо Маркета</a></span>
   </div>
   <div class="head-copy">
-  <p class="lead">Меня зовут Арман. Я разработал Pricewise для продавцов Ozon. В реальной торговле расширение работает на ассортименте больше 600 товаров.</p>
+  <p class="lead">Меня зовут Арман. Я разработал Pricewise для продавцов Ozon и Яндекс Маркета. На Ozon в реальной торговле расширение работает на ассортименте больше 600 товаров.</p>
   <p class="lead lead-accent">Своего сервера расширению не нужно. Оно работает прямо в Google Chrome, обновления приходят автоматически.</p>
   <div class="demo-link">
-    <a class="pill" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener">Попробовать демо</a>
+    <a class="pill" href="https://ozon-price-demo.pages.dev/" target="_blank" rel="noopener"><img class="mp-icon" src="images/market/icon-ozon.png" width="16" height="16" alt="">Демо для Ozon</a>
+    <a class="pill" href="https://market-price-demo.pages.dev/" target="_blank" rel="noopener"><img class="mp-icon" src="images/market/icon-market.png" width="16" height="16" alt="">Демо для Яндекс Маркета</a>
     <details class="buy">
       <summary class="pill">Написать для покупки Pricewise</summary>
       <div class="buy-menu">
@@ -47,12 +56,17 @@
   </div>
   <figure class="shot">
     <video controls playsinline preload="none" poster="images/video-poster-3.webp" width="1920" height="1080" aria-label="Ролик о Pricewise: проверка цен, список изменений, журнал и сборка заказов в кабинете продавца"><source src="video/reklama-7.mp4" type="video/mp4"></video>
-    <figcaption>В ролике версия 1.1.4. С тех пор в Pricewise появились новые функции.</figcaption>
+    <figcaption>В ролике — Pricewise для Ozon, версия 1.1.4. С тех пор появились новые функции и версия для Яндекс Маркета.</figcaption>
   </figure>
 </div>
 
 <main>
 
+<div class="mp-switch" role="tablist" aria-label="Маркетплейс">
+  <button type="button" role="tab" aria-selected="true" data-show="ozon"><img class="mp-icon" src="images/market/icon-ozon.png" width="20" height="20" alt="">Ozon</button>
+  <button type="button" role="tab" aria-selected="false" data-show="market"><img class="mp-icon" src="images/market/icon-market.png" width="20" height="20" alt="">Яндекс Маркет</button>
+</div>
+<div class="market-view" data-market="ozon">
 <section aria-labelledby="features">
   <h2 id="features">Что делает расширение</h2>
   <div class="feature-showcase">
@@ -251,6 +265,231 @@
       <p>Расширение работает через официальный API Ozon. API-ключ создаёте вы в кабинете продавца. Ключ хранится в браузере, зашифрованный вашим паролем, и отправляется только в Ozon. Для аналитики нужны права чтения; расширение покажет, если их не хватает. Данные не уходят разработчику и третьим лицам.</p>
 </section>
 
+</div>
+<div class="market-view" data-market="market" hidden>
+<section aria-labelledby="m-features">
+  <h2 id="m-features">Что делает расширение на Яндекс Маркете</h2>
+  <figure class="shot">
+    <img src="images/market/cabinet-light.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Pricewise.Market в кабинете продавца Яндекс Маркета: панель справа, раздел «Цены».">
+    <figcaption>Pricewise.Market открывается панелью прямо в кабинете Маркета. Данные на снимках условные.</figcaption>
+  </figure>
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Цены по привлекательности.</strong> Pricewise проверяет все товары по расписанию, пока открыт Chrome. Если Маркет считает цену умеренной или непривлекательной, расширение снижает её до привлекательной. Если цена заметно ниже привлекательной, поднимает её.</p>
+      <p class="feature text"><strong>Минимальная цена.</strong> Pricewise выгружает таблицу для Excel со всеми товарами. Вы вписываете порог каждого товара и загружаете таблицу обратно: ниже порога цена не опустится. Там же отмечаете товары, которые трогать не нужно.</p>
+      <p class="feature text"><strong>Нет в наличии.</strong> Пока товара нет, расширение поднимает цену, чтобы его не купили по старой.</p>
+      <p class="feature text"><strong>Товары в пути.</strong> Цену товара, который уже едет к покупателю, расширение не снижает.</p>
+      <p class="feature text"><strong>Два режима.</strong> Цены меняются автоматически или после вашего подтверждения. Во втором режиме вы видите список изменений с причинами и отмечаете, что применить.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/prices.webp" width="1920" height="1728" loading="lazy" decoding="async" alt="Скриншот Pricewise для Яндекс Маркета: список цен, которые ждут подтверждения.">
+      <figcaption>Список изменений в режиме с подтверждением: старая цена зачёркнута, рядом новая, причина и оценка Маркета.</figcaption>
+    </figure>
+  </div>
+
+  <div id="m-more-features" class="more-features" hidden>
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/journal.webp" width="1920" height="1389" loading="lazy" decoding="async" alt="Журнал изменений цен Pricewise.Market.">
+      <figcaption>Журнал изменений: время, артикул, было и стало, причина и итог.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Журнал и откат.</strong> Каждое изменение записывается в журнал, его можно скачать для Excel. Последние изменения откатываются одной кнопкой.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Карантин цен.</strong> Цены, которые Маркет задержал в карантине, видны списком. Вы отмечаете верные и подтверждаете их. Цену ниже порога расширение не подтвердит.</p>
+      <p class="feature text"><strong>Акции ниже порога.</strong> Если Маркет сам добавил товар в акцию по цене ниже вашего порога, товар появится в списке, и его можно убрать из акции.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/quarantine.webp" width="1920" height="569" loading="lazy" decoding="async" alt="Раздел «Карантин цен Маркета» в Pricewise.Market.">
+      <figcaption>Карантин цен Маркета: было, цена в карантине и почему Маркет её задержал.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/tariffs.webp" width="1920" height="528" loading="lazy" decoding="async" alt="Раздел «Тарифы Маркета» в Pricewise.Market.">
+      <figcaption>Тарифы Маркета: что изменилось и журнал тарифов для Excel.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Тарифы.</strong> Pricewise следит за тарифами Маркета и сообщает, когда они меняются. Журнал тарифов скачивается для Excel.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Магазин.</strong> Невыкупы и возвраты, которые ждут в пункте выдачи, со сроком: за 2 дня до срока придёт уведомление. Отзывы с оценкой 1–3 и вопросы без ответа, рейтинг карточек и что в них заполнить, буст продаж и «Бестселлеры Маркета».</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/shop.webp" width="1920" height="1728" loading="lazy" decoding="async" alt="Вкладка «Магазин» в Pricewise.Market.">
+      <figcaption>Вкладка «Магазин»: что требует действия — сверху плитками.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/shop-quality.webp" width="1920" height="682" loading="lazy" decoding="async" alt="Индекс качества магазина в Pricewise.Market.">
+      <figcaption>Индекс качества: расчёты по дням, что тянет индекс вниз и какие заказы на него повлияли.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Индекс качества.</strong> Pricewise показывает индекс качества магазина, что его снизило и сколько нужно, чтобы он вырос. Если индекс упал, придёт уведомление.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Сборка FBS.</strong> Лист подбора и ярлыки Маркета печатаются в одном порядке, по артикулу.</p>
+      <p class="feature text"><strong>Срок отгрузки.</strong> Над списком видно, у скольких заказов срок отгрузки уже прошёл и сколько нужно отгрузить сегодня.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/assembly.webp" width="1920" height="1728" loading="lazy" decoding="async" alt="Страница «Сборка» в Pricewise.Market.">
+      <figcaption>Страница «Сборка»: заказы «Ждут сборки» на выбранный день отгрузки, по порядку артикулов. Справа крупный номер заказа, как на ярлыке.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/picklist.webp" width="1920" height="2715" loading="lazy" decoding="async" alt="Лист подбора с артикулами, количеством и номерами заказов.">
+      <figcaption>Лист подбора для печати. Строки идут в том же порядке, что и ярлыки. Если товаров больше одного, количество напечатано на чёрной плашке.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Лист подбора.</strong> Товары, артикулы, количество и номера заказов на одном листе A4.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Требует внимания.</strong> На одном экране — невыкупы и возвраты, которые пора забрать, товары с низким выкупом, товары, у которых падают или растут заказы, товары в убытке и залежавшиеся.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/report-attention.webp" width="1920" height="2778" loading="lazy" decoding="async" alt="Раздел «Требует внимания» в Pricewise.Market.">
+      <figcaption>«Требует внимания»: всё, что стоит сделать сейчас, — плитками и списками.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/report-buyout.webp" width="1920" height="2778" loading="lazy" decoding="async" alt="Раздел «Выкуп и отмены» в Pricewise.Market.">
+      <figcaption>Выкуп, невыкупы и отмены по товарам и их причины.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Выкуп и отмены.</strong> Выкупленные и невыкупленные товары, отмены и их причины.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Доход.</strong> Доход после услуг Маркета, прибыль по себестоимости из каталога, доход по неделям и куда уходят деньги.</p>
+      <p class="feature text"><strong>Налог и прогноз.</strong> Налог УСН к уплате и прогноз по заказам, которые ещё в пути.</p>
+      <p class="feature text"><strong>ABC по товарам.</strong> Какие товары дают 80 % продаж, какие следующие 15 %, а какие в минусе.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/report-income.webp" width="1920" height="2778" loading="lazy" decoding="async" alt="Раздел «Доход» в Pricewise.Market.">
+      <figcaption>Доход после услуг, прибыль и услуги Маркета, доход по неделям, куда уходят деньги и товары.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/report-unit.webp" width="1920" height="2561" loading="lazy" decoding="async" alt="Раздел «Юнит-экономика» в Pricewise.Market.">
+      <figcaption>Из чего складывается цена штуки и прибыль с каждой проданной штуки по товарам.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Юнит-экономика.</strong> Из чего складывается цена штуки: услуги Маркета, себестоимость, налог и прибыль. Маржа и ROI по каждому товару.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Реклама.</strong> Расходы на буст продаж из денег заказов и ДРР — доля рекламы в продажах.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/report-ads.webp" width="1920" height="2134" loading="lazy" decoding="async" alt="Раздел «Реклама» в Pricewise.Market.">
+      <figcaption>Буст продаж и ДРР по товарам.</figcaption>
+    </figure>
+  </div>
+
+  <div class="feature-showcase">
+    <figure class="shot">
+      <img src="images/market/report-fbs.webp" width="1920" height="1847" loading="lazy" decoding="async" alt="Раздел «Остатки FBS» в Pricewise.Market.">
+      <figcaption>«Остатки FBS»: на сколько дней хватит товара, что пора везти и что залежалось.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature text"><strong>Логистика.</strong> Остатки FBS и FBY, товары «пора везти» и залежавшиеся, деньги в остатках.</p>
+    </div>
+  </div>
+
+  <div class="feature-showcase">
+    <div class="feature-copy">
+      <p class="feature text"><strong>Остатки FBY.</strong> Остатки на складах Маркета и оборачиваемость по оценке Маркета.</p>
+    </div>
+    <figure class="shot">
+      <img src="images/market/report-fby.webp" width="1920" height="1764" loading="lazy" decoding="async" alt="Раздел «Остатки FBY» в Pricewise.Market.">
+      <figcaption>«Остатки FBY»: отметки, деньги в остатках и оборачиваемость по оценке Маркета.</figcaption>
+    </figure>
+  </div>
+  </div>
+  <button type="button" class="drawer-toggle" aria-controls="m-more-features" aria-expanded="false" data-open-text="Свернуть"><span class="drawer-text">Показать все</span><span class="drawer-arrow" aria-hidden="true"></span></button>
+</section>
+
+<section aria-labelledby="m-start">
+  <h2 id="m-start">Как начать</h2>
+  <p class="text">Чтобы купить Pricewise.Market, напишите мне в Telegram <a href="https://t.me/arman_chrome" target="_blank" rel="noopener">@arman_chrome</a> или на почту <a href="mailto:chatikyan.arman@gmail.com">chatikyan.arman@gmail.com</a>. Цену называю в личной переписке.</p>
+  <p class="text">Расширение ставится сразу из магазина Chrome: доступ открываю вашему аккаунту Google по почте. Если что-то работает не так, напишите мне: исправления делаю бесплатно.</p>
+  <p class="text">Скрытых платежей нет. Вы оплачиваете Pricewise.Market и дальше пользуетесь им без доплат. Я продолжаю его улучшать, новые версии приходят сами через магазин Chrome и ничего не стоят. Подписки и платы за запросы нет. Что нового в каждой версии, пишу в Telegram-канале <a href="https://t.me/Price_wise" target="_blank" rel="noopener">@Price_wise</a>.</p>
+  <h3 id="m-setup" class="setup">Как поставить и настроить</h3>
+  <ol class="text steps">
+    <li>После оплаты я открываю доступ вашему аккаунту Google. Установите расширение из магазина Chrome по ссылке, которую я пришлю.</li>
+    <li>В кабинете продавца Маркета создайте отдельный API-ключ для расширения: значок аккаунта → Настройки → API и модули → Токены авторизации → Создать новый токен. Доступы: «Управление ценами», «Продвижение товаров», «Просмотр информации о заказах», «Просмотр товаров и карточек», «Просмотр финансовой информации и отчётности», «Общение с покупателями». «Полное управление кабинетом» не выбирайте.</li>
+    <li>Откройте настройки Pricewise.Market и в разделе «Ключ Маркета» введите API-ключ и пароль. Паролем ключ шифруется в браузере. После запуска Chrome его нужно ввести один раз. Если в кабинете несколько магазинов, выберите нужный в разделе «Магазин».</li>
+    <li>В разделе «Пороги цен» нажмите «Скачать таблицу для Excel». В таблице уже есть все ваши товары с ценой и оценкой Маркета. Впишите в столбец «Порог» минимальную цену. У товаров, которые трогать не нужно, поставьте «да» в столбце «Не трогать». Если в каталоге Маркета указана себестоимость, в столбце «Без убытка ≈» расширение покажет цену, ниже которой продажа уходит в минус.</li>
+    <li>Сохраните таблицу в формате CSV и загрузите её кнопкой «Загрузить пороги». Товары без порога расширение не трогает.</li>
+    <li>В разделе «Правила и расписание» задайте, на сколько рублей ниже привлекательной цены снижать, часы проверок и интервал. Для начала оставьте режим «С подтверждением»: Pricewise покажет новые цены и отправит их в Маркет только после вашего согласия.</li>
+  </ol>
+  <button type="button" class="drawer-toggle drawer-top" aria-controls="m-all-settings" aria-expanded="false"><span class="drawer-text">Все настройки работы</span><span class="drawer-arrow" aria-hidden="true"></span></button>
+  <div id="m-all-settings" class="all-settings text" hidden>
+    <p class="note">На снимках — значения по умолчанию.</p>
+    <h4>Правила и расписание</h4>
+    <ul>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/lower-gap.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Снижать до привлекательной цены минус» в расширении"></div><div class="setting-text">Если Маркет оценивает цену как умеренную или непривлекательную, расширение снижает её до привлекательной минус эта сумма. Если мешает порог — до умеренной.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/dumping.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Демпинг» в расширении"></div><div class="setting-text">Цена ниже привлекательной больше чем на этот процент считается демпингом.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/raise-gap.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Повышать до привлекательной цены минус» в расширении"></div><div class="setting-text">При демпинге цена поднимается до привлекательной минус эта сумма. Если у товара есть зачёркнутая цена — не выше цены со скидкой 5 % от неё.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/max-step.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Шаг цены за раз без подтверждения» в расширении"></div><div class="setting-text">Если цена меняется больше чем на этот процент, изменение ждёт вашего подтверждения.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/anomaly.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Доля изменений для подтверждения всей проверки» в расширении"></div><div class="setting-text">Если за одну проверку меняется больше этой доли товаров, вся проверка ждёт подтверждения.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/window-start.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Проверки с, до и интервал» в расширении"><img src="images/market/settings/window-end.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Проверки с, до и интервал» в расширении"><img src="images/market/settings/interval.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Проверки с, до и интервал» в расширении"></div><div class="setting-text">Проверки идут в эти часы по Москве с этим интервалом, пока открыт Chrome.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/mode.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Режим» в расширении"></div><div class="setting-text">«С подтверждением»: вы видите список изменений с причинами и отмечаете, что применить. «Автоматически»: цены уходят в Маркет сами.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/paused.webp" width="253" height="48" loading="lazy" decoding="async" alt="Настройка «Пауза» в расширении"></div><div class="setting-text">Стоит на панели расширения, а не в настройках. Пока пауза включена, цены не меняются.</div></li>
+    </ul>
+    <h4>Сборка</h4>
+    <ul>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/label-format.webp" width="250" height="84" loading="lazy" decoding="async" alt="Настройка «Размер ярлыка» в расширении"></div><div class="setting-text">Размер ярлыка Маркета для печати. На листе A4 — ярлык того формата, что выбран в кабинете Маркета.</div></li>
+    </ul>
+    <h4>Аналитика и логистика</h4>
+    <ul>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/buyout-low.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Выкуп ниже, подсвечивать» в расширении"></div><div class="setting-text">Товары с выкупом ниже этого процента выделяются в «Аналитике» и в «Требует внимания».</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/stock-days-low.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Остатка меньше чем на, дней» в расширении"></div><div class="setting-text">Товар помечается «пора везти».</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/idle-days.webp" width="250" height="105" loading="lazy" decoding="async" alt="Настройка «Без продаж больше, дней» в расширении"></div><div class="setting-text">Товар помечается «залежался».</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/tax-percent.webp" width="250" height="86" loading="lazy" decoding="async" alt="Настройка «Ставка УСН «Доходы»» в расширении"></div><div class="setting-text">По этой ставке считается налог в «Доходе». Пусто — 6 %, 0 — налог не считать.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/tax-advances-paid.webp" width="250" height="106" loading="lazy" decoding="async" alt="Настройка «Авансы УСН за год уже уплачены» в расширении"></div><div class="setting-text">Уплаченные авансы вычитаются из налога за год.</div></li>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/expenses.webp" width="480" height="142" loading="lazy" decoding="async" alt="Настройка «Внешние расходы в месяц» в расширении"></div><div class="setting-text">Расходы вне Маркета для чистой прибыли. Строка «Название; сумма в месяц; артикул»: без артикула расход делится на все товары по продажам, с артикулом — только на этот товар.</div></li>
+      <li class="setting"><div class="setting-text"><strong>Себестоимость</strong> Pricewise берёт из каталога Маркета. По ней считаются прибыль, маржа и ROI.</div></li>
+    </ul>
+    <h4>Кабинет Маркета</h4>
+    <ul>
+      <li class="setting"><div class="setting-shots"><img src="images/market/settings/cabinet-arrow.webp" width="250" height="48" loading="lazy" decoding="async" alt="Настройка «Стрелка у края окна» в расширении"></div><div class="setting-text">Открывает панель расширения в кабинете Маркета. Без неё панель открывается значком расширения справа от адресной строки Chrome.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="m-security">
+  <h2 id="m-security">Безопасность</h2>
+  <p class="text">Расширение работает через официальный API Яндекс Маркета. Ключ создаёте вы в кабинете Маркета. Он хранится в браузере, зашифрованный вашим паролем, и отправляется только в Маркет. Данные не уходят разработчику и третьим лицам.</p>
+</section>
+</div>
+
 </main>
 
 <footer class="end">
@@ -303,6 +542,13 @@ document.addEventListener('keydown', (e) => {
     d.querySelector('summary').focus();
   }
 });
+for (const tab of document.querySelectorAll('.mp-switch button')) {
+  tab.addEventListener('click', () => {
+    for (const other of document.querySelectorAll('.mp-switch button')) other.setAttribute('aria-selected', String(other === tab));
+    for (const view of document.querySelectorAll('.market-view')) view.hidden = view.dataset.market !== tab.dataset.show;
+    requestAnimationFrame(() => shows.forEach(fitShot));
+  });
+}
 </script>
 </body>
 </html>
